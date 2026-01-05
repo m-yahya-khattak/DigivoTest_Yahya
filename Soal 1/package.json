@@ -1,0 +1,20 @@
+{
+  "name": "soal-1-image-webp-converter",
+  "version": "1.0.0",
+  "description": "Microservices REST API with HMAC SHA-512 for image to WEBP conversion",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["api", "webp", "hmac", "microservices"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sharp": "^0.33.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  }
+}
+

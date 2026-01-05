@@ -1,0 +1,18 @@
+{
+  "name": "soal-2-order-unique-code",
+  "version": "1.0.0",
+  "description": "Order table with unique code generation system",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "generate": "node generateOrders.js"
+  },
+  "keywords": ["mysql", "order", "unique-code"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.6.5",
+    "dotenv": "^16.3.1"
+  }
+}
+
